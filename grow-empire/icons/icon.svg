@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" data-w="1024" data-h="1024">
+<!-- Grow Empire app icon: the game's orange factory on a green hill, a rising arrow behind it.
+     Full-bleed square: Android, iOS and the stores round the corners themselves. Keep the drawing
+     inside the middle 66% (Android adaptive icons crop the rest). #bg and #fg are the two layers of
+     the Android adaptive icon (tools/render-art.mjs renders each alone too). -->
+<defs>
+  <radialGradient id="sky" cx="0.5" cy="0.22" r="0.85"><stop offset="0" stop-color="#C9EEFF"/><stop offset="0.45" stop-color="#6CC6FA"/><stop offset="1" stop-color="#2F86D6"/></radialGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8BDB5A"/><stop offset="1" stop-color="#3D9A25"/></linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA67C"/><stop offset="1" stop-color="#D2552E"/></linearGradient>
+  <linearGradient id="arrow" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFD23F"/><stop offset="1" stop-color="#FFB000"/></linearGradient>
+  <radialGradient id="coin" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFF6C2"/><stop offset="0.55" stop-color="#FFD23F"/><stop offset="1" stop-color="#E89A00"/></radialGradient>
+</defs>
+<g id="bg">
+<rect width="1024" height="1024" fill="url(#sky)"/>
+<ellipse cx="512" cy="1060" rx="760" ry="330" fill="url(#hill)"/>
+<ellipse cx="512" cy="1060" rx="760" ry="330" fill="none" stroke="#2F7A1C" stroke-width="10" opacity="0.5"/>
+</g>
+<g id="fg" transform="translate(512 548) scale(0.84) translate(-512 -548)">
+<!-- rising arrow (behind the factory) -->
+<path d="M168 668 L388 470 L520 560 L742 330" fill="none" stroke="#7E4500" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 668 L388 470 L520 560 L742 330" fill="none" stroke="url(#arrow)" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650 288 L812 252 L782 414 Z" fill="url(#arrow)" stroke="#7E4500" stroke-width="16" stroke-linejoin="round"/>
+<!-- factory (icon_factory.svg drawn large) -->
+<g transform="translate(232 352) scale(5)">
+  <ellipse cx="64" cy="114" rx="56" ry="6" fill="#000" opacity="0.18"/>
+  <path d="M14 112 V56 L40 70 V56 L66 70 V56 L92 70 V30 H112 V112 Z" fill="url(#wall)" stroke="#5E2A1A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M19 62 L38 72 M45 62 L64 72 M71 62 L90 72" stroke="#FFFFFF" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+  <rect x="26" y="82" width="16" height="16" rx="3" fill="#A6DDFF" stroke="#5E2A1A" stroke-width="3.5"/>
+  <rect x="54" y="82" width="16" height="16" rx="3" fill="#A6DDFF" stroke="#5E2A1A" stroke-width="3.5"/>
+  <rect x="82" y="82" width="16" height="30" rx="3" fill="#FFC93C" stroke="#5E2A1A" stroke-width="3.5"/>
+  <rect x="97" y="36" width="10" height="4" rx="1" fill="#FFFFFF" opacity="0.5"/>
+</g>
+<!-- coins -->
+<g transform="translate(150 640)">
+  <circle cx="64" cy="70" r="56" fill="#B37300"/><circle cx="64" cy="64" r="52" fill="url(#coin)"/>
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#D99400" stroke-width="7"/>
+  <ellipse cx="46" cy="38" rx="15" ry="8" fill="#FFF" opacity="0.6"/>
+</g>
+</g>
+</svg>

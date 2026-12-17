@@ -3,5 +3,10 @@
     "slug": "car-racing",
     "name": "Andromeda Car Racing",
     "description": "A 3D highway and circuit racer that works fully offline. No account, no ads."
+  },
+  {
+    "slug": "grow-empire",
+    "name": "Grow Empire",
+    "description": "Merge goods, run four businesses and grow a business empire. Works offline, no account."
   }
 ]
