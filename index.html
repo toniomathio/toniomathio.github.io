@@ -51,6 +51,7 @@
     .cta .ico { font-size: 1.4rem; line-height: 1; }
     .cta small { display: block; font-weight: 600; color: var(--muted); font-size: .78rem; }
     .cta[aria-disabled="true"] { cursor: default; }
+    .cta[href]:hover, .cta[href]:focus-visible { box-shadow: 0 0 0 2px var(--accent), 0 4px 0 rgba(0,0,0,.3); }
 
     /* ---------- screenshots ---------- */
     /* Desktop: a centered 3×2 gallery. Phones/tablets: a swipeable row (see media query). */
@@ -113,7 +114,7 @@
     <h1>ANDROMEDA <span>BLOCK PUZZLE</span></h1>
     <p class="tagline">A relaxing block puzzle you can play anywhere — even offline. No sign-up, no account: just drop blocks, clear lines and beat your best score.</p>
     <div class="ctas">
-      <a class="cta" aria-disabled="true"><span class="ico">▶</span><span>Google Play<small>Coming soon</small></span></a>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.andromedablockpuzzle.game" rel="noopener"><span class="ico">▶</span><span><small>Get it on</small>Google Play</span></a>
       <a class="cta" aria-disabled="true"><span class="ico">▶</span><span>App Store<small>Coming soon</small></span></a>
     </div>
   </header>
