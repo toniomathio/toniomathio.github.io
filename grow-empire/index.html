@@ -7,7 +7,11 @@
   <meta name="description" content="Grow Empire: merge goods, run four businesses and grow a business empire. Works offline, no account. By JerlinPhoenix.">
   <meta property="og:title" content="Grow Empire">
   <meta property="og:description" content="Merge goods, run four businesses and grow a business empire. Works offline, no account.">
-  <meta property="og:image" content="https://toniomathio.github.io/grow-empire/icons/icon-512.png">
+  <meta property="og:image" content="https://toniomathio.github.io/grow-empire/feature-graphic.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Grow Empire: a log pile, a workshop, a factory, a mall and a tower on a green hill">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#2f86d6">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
@@ -35,6 +39,7 @@
     .hero { text-align: center; padding-block: 56px 24px; }
     .logo { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 14px 40px rgba(0,0,0,.45), 0 0 0 1px var(--line); }
     h1 { font-size: clamp(2.4rem, 7vw, 4rem); line-height: 1; margin: 22px 0 0; letter-spacing: .02em; font-weight: 900; }
+    .wordmark { display: block; width: min(80vw, 420px); height: auto; margin: 0 auto; filter: drop-shadow(0 10px 24px rgba(0,0,0,.35)); }
     .tagline { color: var(--muted); font-size: clamp(1.05rem, 2.2vw, 1.25rem); max-width: 620px; margin: 20px auto 30px; }
     .ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
     .cta { display: inline-flex; align-items: center; gap: 12px; min-width: 190px; padding: 12px 22px; border-radius: 16px;
@@ -85,7 +90,7 @@
 <body>
   <header class="hero container">
     <img class="logo" src="icons/icon-512.png" alt="" width="512" height="512">
-    <h1>GROW EMPIRE</h1>
+    <h1><img class="wordmark" src="logo.svg" alt="Grow Empire" width="502" height="387"></h1>
     <p class="tagline">Merge logs into furniture and cotton into sofas, fill the trucks' orders and grow a small wood workshop into a business empire. Plays offline, no sign-up.</p>
     <div class="ctas">
       <a class="cta" aria-disabled="true"><span class="ico">▶</span><span>Google Play<small>Coming soon</small></span></a>
@@ -126,7 +131,7 @@
 
   <footer class="container">
     <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:toniomathio@gmail.com">Contact</a></nav>
-    <div>© 2026 JerlinPhoenix · Version 0.2.0</div>
+    <div>© 2026 JerlinPhoenix · Version 0.3.0</div>
   </footer>
 
   <script>
